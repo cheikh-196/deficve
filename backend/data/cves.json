@@ -1,0 +1,16 @@
+[
+  {
+    "cve_id": "CVE-2024-0001",
+    "description": "Critical buffer overflow vulnerability in Apache HTTP Server allows remote code execution through malformed HTTP headers",
+    "published_date": "2024-01-15",
+    "cvss_v3": { "base_score": 9.8 },
+    "severity": "CRITICAL",
+    "vendor": "Apache",
+    "product": "HTTP Server",
+    "cwe": "CWE-120",
+    "exploit_available": true,
+    "patch_available": true,
+    "references": ["https://httpd.apache.org/security/", "https://nvd.nist.gov/vuln/detail/CVE-2024-0001"]
+  }
+  
+]
